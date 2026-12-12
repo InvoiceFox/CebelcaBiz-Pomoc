@@ -24,7 +24,9 @@ tiskalnike na termični trak.
 * **[Predračuni, ponudbe](racuni/predracuni_ponudbe/)** *
 * [Avansni računi](racuni/avansni_racuni/) *
 * [Izdajanje računov v tujino](racuni/izdajanje_v_tujino/) *
-* [E-računi proračunskim uporabnikom](racuni/eracuni_eslog/) *
+* **[E-računi](racuni/e-racuni/)** **
+* **[Partnerji (stranke)](racuni/partnerji/)** **
+* **[Zbirka besedil](racuni/zbirka_besedil/)** **
 * [Izvoz podatkov za računovodstvo](racuni/izvoz_podatkov_za_racunovodstvo/) **
 * [Povezava s spletno trgovino](https://github.com/InvoiceFox/CebelcaBIZ-WooCommerce#readme) *
 * [Napredne nastavitve](racuni/napredne_nastavitve/) *
@@ -76,12 +78,18 @@ tiskalnike na termični trak.
 
 ### Razno
 
+* **[Upravljanje pravic](faq/upravljanje_pravic/)** **
 * [Dodatni dostopi](faq/dodatni_dostopi/) **
 * [Primer uporabe ikon](faq/ikone-primer/) *
+
+## Avtomatizacija in workflows
+
+* **[CamScanner + Google Drive](workflows/camscanner_google_drive/)** **
 
 ## Integracije
 
 ### Spletne trgovine
 
+* **[OpenCart integracija](integracije/opencart/)** **
 * **[Dodatek za Woocommerce](integracije/woocommerce/)** **
 * **[Povezava s Shopify](integracije/shopify/)** **

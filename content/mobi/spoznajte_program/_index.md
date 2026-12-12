@@ -1,4 +1,23 @@
 
+---
+title: "Spoznajte program"
+description: "Vmesnik in osnovne funkcije mobilne aplikacije Čebelca MOBI"
+weight: 20
+toc: true
+---
+
+# Spoznajte program
+
+Ko prvič zaženete Čebelca MOBI, se vam prikaže glavna stran aplikacije z osnovnimi funkcijami.
+
+![Glavna stran Čebelca MOBI](images/scr_mobi_front.png)
+
+## Glavne funkcije
+
+**Nov račun** - Ustvarjanje novega računa za prodajo  
+**Upravljanje** - Dostop do nastavitev, poročil in podatkov  
+**Nastavitve** - Konfiguracija aplikacije in davčnih blagajn
+
 # Upravljanje
 
 Do vmesnika za upravljanje blagajne pridete s klikom na tipko "Upravljanje" na prvi strani Čebelce MOBI. Vmesnik za upravljanje vam nudi več zavihkov.

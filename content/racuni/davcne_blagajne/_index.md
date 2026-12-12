@@ -33,6 +33,8 @@ Izberite to opcijo če v tem letu ne boste imeli nobenega gotovinskega računa. 
 
 Če ste izbrali potrjevanje vseh računov ali opcijsko potrjevanje naložite še vaše namensko digitalno potdrilo in vnesite geslo za potrdilo. 
 
+![Nastavitve davčnih blagajn](images/scr_cebiz_davblag_settings.png)
+
 Namensko digitalno potrdilo je posebno potrdilo namenjeno le davčnemu potrjevanju računov (ni sigenca). Potrdilo dobite preko e-davkov v 10 minutah.
 Preberite si **[navodila za pridobitev namenskega dig. potrdila](/navodila/faq/namensko_digitalno_potrdilo/)**.
 
@@ -64,8 +66,13 @@ Davčno potrjen račun ustvarite popolnoma enako kot navaden račun. Več [o izd
 
 ### Izdajte račun
 
-Dokler račun ni izdan in torej nima številke je OSNUTEK. OSNUTEK še ni račun, lahko ga spreminjate ali pobrišete. Ko želite račun izdati pritisnete **Izdaj račun**. Odpre se okence, kjer lahko izberete prostor-blagajno, če jih imate več in potem račun izdate. S tem
-račun pridobi številko, če ste izbrali davčno potrjevanje se podatki računa pošljejo na FURS in račun je izdan. Na davčno potrjenem računu so izpisani EOR, ZOI ter QR koda za preverjanje računa. Na seznamu računov je poleg številke kljukica.
+Dokler račun ni izdan in torej nima številke je OSNUTEK. OSNUTEK še ni račun, lahko ga spreminjate ali pobrišete. Ko želite račun izdati pritisnete **Izdaj račun**. Odpre se okence, kjer lahko izberete prostor-blagajno, če jih imate več in potem račun izdate.
+
+![Izdaja davčno potrjenega računa](images/scr_cebiz_davblag_finalize.png)
+
+S tem račun pridobi številko, če ste izbrali davčno potrjevanje se podatki računa pošljejo na FURS in račun je izdan. Na davčno potrjenem računu so izpisani EOR, ZOI ter QR koda za preverjanje računa. Na seznamu računov je poleg številke kljukica.
+
+![Primer davčno potrjenega računa](images/scr_cebiz_davblag_pdf_sample.png)
 
 Če ste izbrali opcijsko potrjevanje ste v okencu lahko izbirali ali naj se račun davčno potrdi ali ne. Če izberete Ne, je postopek enak kot pri izdajanju navadnega računa.
 

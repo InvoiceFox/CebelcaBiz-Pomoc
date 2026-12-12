@@ -96,6 +96,11 @@ Edavki lahko javijo tudi določene očitne vsebinske napake (npr. neujemanje osn
 
 Evidence morate oddati v svojem davčnem obdobju če ste imeli račune v tem obdobju ali ne. Tudi če niste prejeli ali izdali nobenih računov v obdobju, **morate oddati prazne evidence**.
 
+### Vnos obdobja
+
+V prvo polje na levi se vnese obdobje za katerega vnašate. To polje ima nekoliko nenavadno obliko zapisa, kar povzroča težave uporabnikom. Če oddajate npr. za mesec **maj**, morate v to polje vnesti `0505`. Če za **december** potem
+`1212`. Če pa ste 3-mesečni zavezanec in oddajate za npr obdobje od januara do marca pa vnesete `0103`. Torej dvomestno številko za mesec od katerega, ter do katerega velja obdobje.
+
 ### Atipični zavezanci
 
 Načeloma morate v evidence vpisati le prejete in izdane račun v EU trg. Račune iz domačega trga, kjer niste DDV zavezanvci ne vnašate, a preverite pri svojem računovodju za vaš primer. Katere stolpce točno je treba izpolniti morate prav tako vedeti sami, če evidence urejate sami. 
@@ -111,6 +116,9 @@ Od Booking in AirBnB prejmete račun za provizijo. Vi izdate račun stranki norm
 Od agencij iz EU pa prejmete račun za provizijo, ki vam jo zaračunajo in te račune
 za provizijo morate vnesti v evidence in oddati. Tu je posebnost to, da morate tak **račun za provizijo vnesti v KIR in v KPR evidenco**!
 
+Za podrobnejša navodila si lahko preberete le ta v 
+
+
 #### Booking
 
 Od Booking običajno dobite en račun za provizijo za cel mesec. Tako da za en mesec vnesete eno vrstico med prejete račune (KPR), pa tudi eno vrstico v izdane račune (KIR). 
@@ -119,7 +127,7 @@ Pri KPR:
 
  * Vnesete ODBDOBJE, P2, P3, P4, P5, P6, P7, P7DS
  * V polje **P11** vnesete **osnovo** provizije
- * V polje **P18** vnesete **znesek DDV** provizije
+ * V polje **P17** vnesete **znesek DDV** provizije
 	
 Pri KIR:
 
@@ -159,3 +167,17 @@ Zelo pozorni morate biti pri poročanju računov za pretekla že zaključena obd
 V primeru da se oddajo samo evidence in obrazec ni kreiran avtomatsko, je potrebno obrazec DDV-O oddati ročno v rokih določenih z zakonom. (20 ali zadnji dan v mesecu).
 
 **Pozor:** tisti, ki imajo dobave blaga ali storitev v EU morajo oddati tudi obrazec VIES-KP (RP-O) Rekapitulacijsko poročilo, prav tako do 20. v mesecu. **Ta obrazec se zaenkrat ne kreira avtomatsko in ga vedno potrebno oddajati ročno do 20. v mesecu.**
+
+
+## Posebnosti
+
+### MacOSX Safari
+
+Safari na MacOSX ima posebnost, da Zip datoteko avtomatsko odzipa v mapo na vašem pomnilniku. Težava nastopi, da FURS strežnik pričakuje, da nanj naložite Zip datoteko. Če pa potem to mapo ponovno zazipate pa MacOSX doda neko svojo
+mapo v paket kar povzroči, da FURS paketa ne sprejme. To avtomatsko odzipanje lahko na Safariju izklopite:
+
+1. Odprite Safari.
+1. V zgornji vrstici menija (levo zgoraj) kliknite na Safari in izberite Nastavitve... (Settings...) oziroma pritisnite bližnjico Command (⌘) + ,.
+3. Izberite prvi zavihek Splošno (General).
+4. Na samem dnu tega okna poiščite možnost "Po prenosu odpri varne datoteke" (Open "safe" files after downloading).
+5. Odkljukajte (izklopite) to možnost.
